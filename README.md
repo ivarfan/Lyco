@@ -1,6 +1,6 @@
 # Support
 
-Need help with Lyco or have a suggestion? Email us at nafhcaz@gmail.com. If you’re reporting a problem, include your device model, Lyco version, and what happened.
+Need help with Lyco or have a suggestion? Email us at supportfromlyco@gmail.com. If you’re reporting a problem, include your device model, Lyco version, and what happened.
 
 # Privacy Policy
 Last updated November 28, 2026
@@ -15,4 +15,4 @@ If iCloud is enabled for Lyco, your journal and profile, including any profile p
 Managing your data
 You can remove journal entries and change your name or remove your picture in Lyco. Lyco keeps a record of removed entries and when they were removed so those entries stay removed when devices sync. You can change camera, photo library, and notification permissions in your device settings and turn off Lyco’s sync in iCloud settings. Data already synced may remain in iCloud after you turn off sync or uninstall the app.
 
-For privacy questions or help accessing or deleting your data, contact nafhcaz@gmail.com.
+For privacy questions or help accessing or deleting your data, contact supportfromlyco@gmail.com.
