@@ -2,8 +2,7 @@
 
 Need help with Lyco or have a suggestion? Email us at nafhcaz@gmail.com. If you’re reporting a problem, include your device model, Lyco version, and what happened.
 
-# Lyco Support
-Privacy Policy
+# Lyco Privacy Policy
 Last updated November 28, 2026
 
 This policy applies to Lyco for iPhone, iPad, and Mac, provided by Feiyang Fan.
